@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "data": {
+    "raw_dir": "data/raw",
+    "processed_path": "data/processed/dataset.npz",
+    "min_objects": 1,
+    "max_objects": 5,
+    "render_width": 160,
+    "render_height": 120,
+    "input_width": 48,
+    "input_height": 36,
+    "features": "foreground",
+    "normalization": "global",
+    "split_per_class": {
+      "train": 2000,
+      "val": 400,
+      "test": 400
+    }
+  },
+  "model": {
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "relu",
+    "dropout": 0.3
+  },
+  "training": {
+    "epochs": 80,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "lr_schedule": {
+      "type": "plateau",
+      "factor": 0.5,
+      "patience": 3,
+      "min_lr": 0.0001
+    },
+    "early_stopping_patience": 15,
+    "augment_hflip": true
+  },
+  "paths": {
+    "model_path": "models/best_model.npz",
+    "results_dir": "results"
+  }
+}

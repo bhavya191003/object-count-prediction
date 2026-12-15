@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data, models and logs (reproducible with `python main.py all`)
+/data/
+/models/
+/logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

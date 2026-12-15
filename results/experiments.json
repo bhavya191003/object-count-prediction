@@ -1,0 +1,112 @@
+[
+  {
+    "experiment": "ReLU, 3 hidden layers, plateau LR (baseline)",
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "relu",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.8985,
+    "test_acc": 0.8905,
+    "best_epoch": 37,
+    "seconds": 21.8
+  },
+  {
+    "experiment": "Sigmoid, 3 hidden layers, plateau LR",
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "sigmoid",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.889,
+    "test_acc": 0.872,
+    "best_epoch": 37,
+    "seconds": 25.8
+  },
+  {
+    "experiment": "ReLU, 1 hidden layer [512]",
+    "hidden_sizes": [
+      512
+    ],
+    "activation": "relu",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.878,
+    "test_acc": 0.865,
+    "best_epoch": 38,
+    "seconds": 16.6
+  },
+  {
+    "experiment": "ReLU, 2 hidden layers [512, 256]",
+    "hidden_sizes": [
+      512,
+      256
+    ],
+    "activation": "relu",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.895,
+    "test_acc": 0.9005,
+    "best_epoch": 40,
+    "seconds": 20.0
+  },
+  {
+    "experiment": "ReLU, 4 hidden layers [512, 256, 128, 64]",
+    "hidden_sizes": [
+      512,
+      256,
+      128,
+      64
+    ],
+    "activation": "relu",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.887,
+    "test_acc": 0.8865,
+    "best_epoch": 40,
+    "seconds": 23.4
+  },
+  {
+    "experiment": "ReLU, constant LR 0.01",
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "relu",
+    "lr_schedule": "constant",
+    "best_val_acc": 0.873,
+    "test_acc": 0.8705,
+    "best_epoch": 37,
+    "seconds": 23.7
+  },
+  {
+    "experiment": "ReLU, step decay LR (x0.5 every 8 epochs)",
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "relu",
+    "lr_schedule": "step",
+    "best_val_acc": 0.8885,
+    "test_acc": 0.8865,
+    "best_epoch": 33,
+    "seconds": 21.8
+  },
+  {
+    "experiment": "ReLU, no momentum (plain mini-batch SGD, lr 0.05)",
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "relu",
+    "lr_schedule": "plateau",
+    "best_val_acc": 0.8775,
+    "test_acc": 0.87,
+    "best_epoch": 40,
+    "seconds": 15.9
+  }
+]
